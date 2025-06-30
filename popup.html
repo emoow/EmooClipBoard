@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Smart Clipboard</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h1>Smart Clipboard</h1>
+  <div class="controls">
+    <input type="text" id="search-input" placeholder="🔍 Search your clipboard..." />
+    <select id="filter-select" class="control-select">
+      <option value="all">📋 All</option>
+      <option value="url">🔗 URLs</option>
+      <option value="email">📧 Emails</option>
+      <option value="phone">📞 Phone</option>
+      <option value="number">🔢 Numbers</option>
+      <option value="text-long">📄 Long Text</option>
+      <option value="text-short">📝 Short Text</option>
+    </select>
+    <button id="clear-all-btn" class="control-btn">🧹 Clear All</button>
+  </div>
+  <div class="stats">
+    <div class="stat-item">
+      <span class="stat-label">Total Items:</span>
+      <span id="total-count" class="stat-value">0</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-label">Today:</span>
+      <span id="today-count" class="stat-value">0</span>
+    </div>
+  </div>
+  <div id="clipboard-content"></div>
+  <h2>Emoo Clipboard</h2>
+  <ul id="clipboard-list"></ul>
+  <script src="popup.js"></script>
+</body>
+</html>
+
