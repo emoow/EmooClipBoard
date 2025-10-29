@@ -171,13 +171,13 @@ function showIntelligentSuggestions(element, suggestions) {
     left: ${rect.left + window.scrollX}px;
     width: ${Math.max(rect.width, 200)}px;
     max-width: 400px;
-    background: linear-gradient(135deg, #0066ff, #0052cc);
-    border: 2px solid rgba(255, 255, 255, 0.3);
+    background: linear-gradient(135deg, #FFD700, #FFA500);
+    border: 2px solid rgba(139, 69, 19, 0.4);
     border-radius: 12px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
     z-index: 10000;
     font-family: 'Comic Sans MS', cursive, sans-serif;
-    color: white;
+    color: #2a1a00;
     padding: 10px;
     animation: slideIn 0.3s ease;
   `;
@@ -201,10 +201,10 @@ function showIntelligentSuggestions(element, suggestions) {
     const typeIcon = getTypeIcon(item.type);
     
     suggestionItem.innerHTML = `
-      <div style="display: flex; align-items: center; gap: 8px; padding: 8px; background: rgba(255, 255, 255, 0.1); border-radius: 8px; margin-bottom: 4px; cursor: pointer; transition: all 0.2s ease;">
+      <div style="display: flex; align-items: center; gap: 8px; padding: 8px; background: rgba(139, 69, 19, 0.2); border-radius: 8px; margin-bottom: 4px; cursor: pointer; transition: all 0.2s ease;">
         <span style="font-size: 14px;">${typeIcon}</span>
-        <span style="flex: 1; font-size: 11px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">${escapeHtml(preview)}</span>
-        <span style="font-size: 10px; opacity: 0.7;">Ctrl+${index + 1}</span>
+        <span style="flex: 1; font-size: 11px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #2a1a00;">${escapeHtml(preview)}</span>
+        <span style="font-size: 10px; opacity: 0.7; color: #2a1a00;">Ctrl+${index + 1}</span>
       </div>
     `;
     
@@ -214,12 +214,12 @@ function showIntelligentSuggestions(element, suggestions) {
     });
     
     suggestionItem.addEventListener('mouseenter', () => {
-      suggestionItem.firstElementChild.style.background = 'rgba(255, 255, 255, 0.2)';
+      suggestionItem.firstElementChild.style.background = 'rgba(139, 69, 19, 0.35)';
       suggestionItem.firstElementChild.style.transform = 'scale(1.02)';
     });
-    
+
     suggestionItem.addEventListener('mouseleave', () => {
-      suggestionItem.firstElementChild.style.background = 'rgba(255, 255, 255, 0.1)';
+      suggestionItem.firstElementChild.style.background = 'rgba(139, 69, 19, 0.2)';
       suggestionItem.firstElementChild.style.transform = 'scale(1)';
     });
     

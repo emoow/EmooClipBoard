@@ -1,12 +1,12 @@
-/* popup.css - Electric Blue Humorous Design */
+/* popup.css - Yellowish Gold Humorous Design */
 body {
   width: 400px;
   min-height: 500px;
   margin: 0;
   padding: 0;
   font-family: 'Comic Sans MS', cursive, sans-serif;
-  background: linear-gradient(135deg, #0066ff, #0052cc, #003d99);
-  color: white;
+  background: linear-gradient(135deg, #FFD700, #FFA500, #FF8C00);
+  color: #2a1a00;
   overflow-x: hidden;
 }
 
@@ -16,9 +16,10 @@ h1 {
   padding: 20px;
   font-size: 24px;
   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
-  background: rgba(255, 255, 255, 0.1);
-  border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+  background: rgba(139, 69, 19, 0.2);
+  border-bottom: 2px solid rgba(139, 69, 19, 0.3);
   position: relative;
+  color: #2a1a00;
 }
 
 h1::before {
@@ -74,11 +75,12 @@ h1::after {
   text-align: center;
   padding: 40px 20px;
   font-size: 16px;
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(139, 69, 19, 0.2);
   border-radius: 15px;
   margin: 20px 0;
-  border: 2px dashed rgba(255, 255, 255, 0.3);
+  border: 2px dashed rgba(139, 69, 19, 0.4);
   animation: pulse 2s infinite;
+  color: #2a1a00;
 }
 
 @keyframes pulse {
@@ -91,14 +93,15 @@ h1::after {
 }
 
 .clipboard-item {
-  background: rgba(255, 255, 255, 0.15);
+  background: rgba(139, 69, 19, 0.2);
   border-radius: 12px;
   margin-bottom: 12px;
   padding: 12px;
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(139, 69, 19, 0.3);
   transition: all 0.3s ease;
   position: relative;
   overflow: hidden;
+  color: #2a1a00;
 }
 
 .clipboard-item::before {
@@ -108,14 +111,14 @@ h1::after {
   left: -100%;
   width: 100%;
   height: 100%;
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+  background: linear-gradient(90deg, transparent, rgba(139, 69, 19, 0.2), transparent);
   transition: left 0.5s ease;
 }
 
 .clipboard-item:hover {
-  background: rgba(255, 255, 255, 0.25);
+  background: rgba(139, 69, 19, 0.35);
   transform: translateY(-2px);
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
 }
 
 .clipboard-item:hover::before {
@@ -131,12 +134,13 @@ h1::after {
 }
 
 .item-type {
-  background: rgba(255, 255, 255, 0.2);
+  background: rgba(139, 69, 19, 0.3);
   padding: 4px 8px;
   border-radius: 20px;
   font-weight: bold;
   text-transform: uppercase;
   letter-spacing: 0.5px;
+  color: #2a1a00;
 }
 
 .item-time {
@@ -152,7 +156,8 @@ h1::after {
   font-family: 'Courier New', monospace;
   font-size: 13px;
   word-break: break-word;
-  border-left: 3px solid #00ccff;
+  border-left: 3px solid #FFB700;
+  color: #2a1a00;
 }
 
 .item-actions {
@@ -176,17 +181,17 @@ h1::after {
 }
 
 .copy-btn {
-  background: linear-gradient(45deg, #00ff88, #00cc66);
-  color: #003d1a;
+  background: linear-gradient(45deg, #FFD700, #FFC700);
+  color: #2a1a00;
 }
 
 .fill-btn {
-  background: linear-gradient(45deg, #ffaa00, #ff8800);
-  color: #331a00;
+  background: linear-gradient(45deg, #FF8C00, #FF6600);
+  color: #2a1a00;
 }
 
 .delete-btn {
-  background: linear-gradient(45deg, #ff4444, #cc2222);
+  background: linear-gradient(45deg, #D2691E, #8B4513);
   color: white;
 }
 
@@ -203,14 +208,14 @@ h1::after {
   position: fixed;
   top: 20px;
   right: 20px;
-  background: rgba(0, 255, 136, 0.9);
-  color: #003d1a;
+  background: rgba(255, 215, 0, 0.95);
+  color: #2a1a00;
   padding: 10px 15px;
   border-radius: 8px;
   font-weight: bold;
   z-index: 1000;
   animation: slideIn 0.3s ease, slideOut 0.3s ease 1.7s;
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
 }
 
 @keyframes slideIn {
@@ -241,50 +246,56 @@ h1::after {
 }
 
 #clipboard-content::-webkit-scrollbar-track {
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(139, 69, 19, 0.2);
   border-radius: 4px;
 }
 
 #clipboard-content::-webkit-scrollbar-thumb {
-  background: rgba(255, 255, 255, 0.3);
+  background: rgba(139, 69, 19, 0.4);
   border-radius: 4px;
 }
 
 #clipboard-content::-webkit-scrollbar-thumb:hover {
-  background: rgba(255, 255, 255, 0.5);
+  background: rgba(139, 69, 19, 0.6);
 }
 
 /* Type-specific styling */
 .clipboard-item[data-type="url"] .item-type {
-  background: linear-gradient(45deg, #00ccff, #0099cc);
+  background: linear-gradient(45deg, #FFD700, #FFB700);
+  color: #2a1a00;
 }
 
 .clipboard-item[data-type="email"] .item-type {
-  background: linear-gradient(45deg, #ff6699, #cc3366);
+  background: linear-gradient(45deg, #FF8C00, #FF6600);
+  color: #2a1a00;
 }
 
 .clipboard-item[data-type="phone"] .item-type {
-  background: linear-gradient(45deg, #66ff99, #33cc66);
+  background: linear-gradient(45deg, #FFAA33, #FF9900);
+  color: #2a1a00;
 }
 
 .clipboard-item[data-type="number"] .item-type {
-  background: linear-gradient(45deg, #ffcc66, #cc9933);
+  background: linear-gradient(45deg, #FFD700, #FFCC00);
+  color: #2a1a00;
 }
 
 .clipboard-item[data-type="text-long"] .item-type {
-  background: linear-gradient(45deg, #cc99ff, #9966cc);
+  background: linear-gradient(45deg, #FFA500, #FF8C00);
+  color: #2a1a00;
 }
 
 .clipboard-item[data-type="text-short"] .item-type {
-  background: linear-gradient(45deg, #99ccff, #6699cc);
+  background: linear-gradient(45deg, #FFB347, #FFA500);
+  color: #2a1a00;
 }
 
 
 /* Controls section */
 .controls {
   padding: 15px;
-  background: rgba(255, 255, 255, 0.1);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(139, 69, 19, 0.2);
+  border-bottom: 1px solid rgba(139, 69, 19, 0.3);
   display: flex;
   gap: 10px;
   align-items: center;
@@ -295,8 +306,8 @@ h1::after {
   padding: 10px 12px;
   border: none;
   border-radius: 20px;
-  background: rgba(255, 255, 255, 0.9);
-  color: #003d99;
+  background: rgba(255, 255, 255, 0.95);
+  color: #2a1a00;
   font-family: inherit;
   font-size: 14px;
   outline: none;
@@ -305,12 +316,12 @@ h1::after {
 
 #search-input:focus {
   background: white;
-  box-shadow: 0 0 10px rgba(0, 204, 255, 0.5);
+  box-shadow: 0 0 10px rgba(255, 183, 0, 0.7);
   transform: scale(1.02);
 }
 
 #search-input::placeholder {
-  color: #666;
+  color: #8B4513;
   font-style: italic;
 }
 
@@ -318,7 +329,7 @@ h1::after {
   padding: 10px 15px;
   border: none;
   border-radius: 20px;
-  background: linear-gradient(45deg, #ff6b6b, #ee5a52);
+  background: linear-gradient(45deg, #D2691E, #8B4513);
   color: white;
   font-family: inherit;
   font-size: 12px;
@@ -343,8 +354,8 @@ h1::after {
   padding: 8px 12px;
   border: none;
   border-radius: 15px;
-  background: rgba(255, 255, 255, 0.9);
-  color: #003d99;
+  background: rgba(255, 255, 255, 0.95);
+  color: #2a1a00;
   font-family: inherit;
   font-size: 12px;
   font-weight: bold;
@@ -355,12 +366,12 @@ h1::after {
 
 .control-select:focus {
   background: white;
-  box-shadow: 0 0 10px rgba(0, 204, 255, 0.5);
+  box-shadow: 0 0 10px rgba(255, 183, 0, 0.7);
 }
 
 .control-select option {
   background: white;
-  color: #003d99;
+  color: #2a1a00;
   padding: 5px;
 }
 
@@ -370,12 +381,13 @@ h1::after {
   background: rgba(0, 0, 0, 0.2);
   display: flex;
   justify-content: space-around;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(139, 69, 19, 0.3);
 }
 
 .stat-item {
   text-align: center;
   font-size: 12px;
+  color: #2a1a00;
 }
 
 .stat-label {
@@ -388,8 +400,8 @@ h1::after {
   display: block;
   font-size: 18px;
   font-weight: bold;
-  color: #00ccff;
-  text-shadow: 0 0 5px rgba(0, 204, 255, 0.5);
+  color: #FFB700;
+  text-shadow: 0 0 5px rgba(255, 183, 0, 0.5);
 }
 
 /* Enhanced clipboard item with category badges */
@@ -402,18 +414,19 @@ h1::after {
   position: absolute;
   top: 8px;
   right: 8px;
-  background: rgba(255, 255, 255, 0.2);
+  background: rgba(139, 69, 19, 0.3);
   padding: 2px 6px;
   border-radius: 10px;
   font-size: 10px;
   font-weight: bold;
   text-transform: uppercase;
   opacity: 0.7;
+  color: #2a1a00;
 }
 
 /* Favorite items */
 .clipboard-item.favorite {
-  border-left: 4px solid #ffaa00;
+  border-left: 4px solid #FFD700;
 }
 
 .clipboard-item.favorite::before {
@@ -427,14 +440,14 @@ h1::after {
 
 /* Recently used items */
 .clipboard-item.recent {
-  background: rgba(0, 255, 136, 0.1);
-  border: 1px solid rgba(0, 255, 136, 0.3);
+  background: rgba(255, 215, 0, 0.15);
+  border: 1px solid rgba(255, 215, 0, 0.4);
 }
 
 /* Frequently used items */
 .clipboard-item.frequent {
-  background: rgba(255, 170, 0, 0.1);
-  border: 1px solid rgba(255, 170, 0, 0.3);
+  background: rgba(255, 140, 0, 0.15);
+  border: 1px solid rgba(255, 140, 0, 0.4);
 }
 
 
@@ -461,22 +474,22 @@ h1::after {
 }
 
 .recent-badge {
-  background: linear-gradient(45deg, #ff6b6b, #ee5a52);
-  color: white;
+  background: linear-gradient(45deg, #FFD700, #FFC700);
+  color: #2a1a00;
 }
 
 .frequent-badge {
-  background: linear-gradient(45deg, #ffaa00, #ff8800);
-  color: white;
+  background: linear-gradient(45deg, #FF8C00, #FF6600);
+  color: #2a1a00;
 }
 
 /* Favorite button styling */
 .favorite-btn {
-  background: linear-gradient(45deg, #ffd700, #ffb347);
-  color: #663300;
+  background: linear-gradient(45deg, #FFD700, #FFB347);
+  color: #2a1a00;
 }
 
 .favorite-btn:hover {
-  background: linear-gradient(45deg, #ffed4e, #ffc947);
+  background: linear-gradient(45deg, #FFED4E, #FFC947);
 }
 
